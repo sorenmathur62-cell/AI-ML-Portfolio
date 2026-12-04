@@ -1,0 +1,8 @@
+# My First Python Program
+
+name = "Soren"
+course = "Artificial Intelligence and Machine Learning"
+
+print("Hello, GitHub!")
+print("My name is", name)
+print("I am learning", course)
