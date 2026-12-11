@@ -1,35 +1,36 @@
-# AI-ML Portfolio
 
-Welcome to my Artificial Intelligence and Machine Learning portfolio!
+# Soren Mathur | AI & Machine Learning Portfolio
+
+Welcome to my AI and Machine Learning portfolio!
+
+I am an MCA graduate specializing in Artificial Intelligence and Machine Learning. I am interested in building practical AI/ML projects and continuously improving my technical skills.
 
 ## About Me
-Hello! My name is Soren Mathur. I have completed my MCA with a specialization in Artificial Intelligence and Machine Learning.
-
-I am interested in Artificial Intelligence, Machine Learning, and Generative AI. I am continuously learning and improving my technical skills.
+- Interested in Artificial Intelligence and Machine Learning.
+- Learning Python and Machine Learning.
+- Exploring Generative AI and Deep Learning.
+- Building practical projects to improve my skills.
 
 ## Technical Skills
 - Python
-- Java
-- C
-- C++
 - Machine Learning
 - Artificial Intelligence
 - TensorFlow
 - PyTorch
+- Java
+- C and C++
 
-## Projects
+## My Projects
 1. Credit Card Fraud Detection
 2. Traffic Sign Recognition for Autonomous Vehicles
 3. Mobile Price Classification
 4. Student Academic Performance Analysis
 
-## Currently Learning
-- Python programming
-- Git and GitHub
-- Machine Learning
-- Generative AI
+## Learning Goals
+- Improve Python programming skills.
+- Build practical AI/ML projects.
+- Learn Generative AI and Deep Learning.
+- Develop a strong project portfolio.
 
-## Connect With Me
-- GitHub: https://github.com/sorenmathur62-cell
-
-Thank you for visiting my portfolio!
+## Contact
+GitHub: https://github.com/sorenmathur62-cell
