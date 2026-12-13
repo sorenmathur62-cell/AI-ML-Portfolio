@@ -32,5 +32,20 @@ I am an MCA graduate specializing in Artificial Intelligence and Machine Learnin
 - Learn Generative AI and Deep Learning.
 - Develop a strong project portfolio.
 
+## Education
+
+- MCA – Artificial Intelligence and Machine Learning
+- Amity University
+- BCA – Jai Narain Vyas University
+
+## Internship Experience
+
+- AI/ML Intern – InLightX Global Pvt. Ltd.
+- Learned Artificial Intelligence, Machine Learning, and Generative AI concepts.
+
+## Certifications
+
+- IBM AI Skills Accelerator
+
 ## Contact
 GitHub: https://github.com/sorenmathur62-cell
