@@ -20,11 +20,22 @@ I am an MCA graduate specializing in Artificial Intelligence and Machine Learnin
 - Java
 - C and C++
 
+
 ## My Projects
-1. Credit Card Fraud Detection
-2. Traffic Sign Recognition for Autonomous Vehicles
-3. Mobile Price Classification
-4. Student Academic Performance Analysis
+
+### 1. Credit Card Fraud Detection
+- Developed a project to identify potentially fraudulent transactions.
+- Focused on distinguishing legitimate transactions from suspicious activities.
+
+### 2. Traffic Sign Recognition for Autonomous Vehicles
+- Explored AI-based traffic sign recognition.
+- Focused on helping autonomous vehicles identify traffic signs and respond appropriately.
+
+### 3. Mobile Price Classification
+- Machine learning project focused on predicting mobile phone price categories.
+
+### 4. Student Academic Performance Analysis
+- Data analysis project focused on understanding student academic performance.
 
 ## Learning Goals
 - Improve Python programming skills.
